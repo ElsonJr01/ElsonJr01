@@ -6,7 +6,7 @@
 
 <p align="center">
   🎓 Estudante de <strong>Engenharia da Computação</strong> · UNIFESSPA <br/>
-  💼 Estagiário em TI na Prefeitura de Marabá (DMTI) <br/>
+  💼 Analista de Sistemas <br/>
   📚 Apaixonado por tecnologia e pela arte da escrita <br/>
   ♟️ Jogador dedicado de <strong>xadrez</strong>, sempre em busca de estratégia — dentro e fora do tabuleiro <br/>
   💻 Entusiasta de programação, inovação e projetos com impacto real
